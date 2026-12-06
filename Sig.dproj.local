@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/12/03 10:05:59.000.761,=C:\Users\Home\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/12/03 10:06:50.000.817,C:\Projetos Delphi\Sig\uPrincipal.pas=C:\Users\Home\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/12/03 10:06:50.000.818,C:\Projetos Delphi\Sig\uPrincipal.dfm=C:\Users\Home\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2026/12/03 10:06:56.000.832,C:\Projetos Delphi\Sig\Sig.dproj=C:\Users\Home\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2026/12/03 10:15:12.000.272,=C:\Projetos Delphi\Sig\Unit2.pas</Transaction>
+    <Transaction>2026/12/03 10:15:43.000.025,=C:\Projetos Delphi\Sig\Unit1.pas</Transaction>
+    <Transaction>2026/12/03 10:16:03.000.020,C:\Projetos Delphi\Sig\uDm.pas=C:\Projetos Delphi\Sig\Unit1.pas</Transaction>
+    <Transaction>2026/12/03 10:16:03.000.020,C:\Projetos Delphi\Sig\uDm.dfm=C:\Projetos Delphi\Sig\Unit1.dfm</Transaction>
+    <Transaction>2026/12/03 15:04:51.000.645,=C:\Projetos Delphi\Sig\Unit1.pas</Transaction>
+    <Transaction>2026/12/03 15:05:03.000.092,C:\Projetos Delphi\Sig\Unit1.pas=C:\Projetos Delphi\Sig\uClasses.pas</Transaction>
+    <Transaction>2026/12/03 18:45:37.000.419,=C:\Projetos Delphi\Sig\Unit1.pas</Transaction>
+    <Transaction>2026/12/03 18:45:49.000.362,C:\Projetos Delphi\Sig\uBiblio.pas=C:\Projetos Delphi\Sig\Unit1.pas</Transaction>
+    <Transaction>2026/12/04 16:54:20.000.679,=C:\Projetos Delphi\Sig\Unit2.pas</Transaction>
+    <Transaction>2026/12/04 17:00:36.000.843,C:\Projetos Delphi\Sig\Unit2.dfm=C:\Projetos Delphi\Sig\uCadCliente.dfm</Transaction>
+    <Transaction>2026/12/04 17:00:36.000.843,C:\Projetos Delphi\Sig\Unit2.pas=C:\Projetos Delphi\Sig\uCadCliente.pas</Transaction>
+    <Transaction>2026/12/05 11:37:28.000.406,=C:\Projetos Delphi\Sig\Unit1.pas</Transaction>
+    <Transaction>2026/12/05 11:38:35.000.401,C:\Projetos Delphi\Sig\uImportacao.pas=C:\Projetos Delphi\Sig\Unit1.pas</Transaction>
+    <Transaction>2026/12/05 11:38:35.000.402,C:\Projetos Delphi\Sig\uImportacao.dfm=C:\Projetos Delphi\Sig\Unit1.dfm</Transaction>
+    <Transaction>2026/12/06 12:26:33.000.993,=C:\Projetos Delphi\Sig\uViewPedido.pas</Transaction>
+    <Transaction>2026/12/06 14:46:41.966,C:\Projetos Delphi\Sig\uCadEstoque.pas=C:\Projetos Delphi\Sig\uCadCliente.pas</Transaction>
+    <Transaction>2026/12/06 14:46:41.966,C:\Projetos Delphi\Sig\uCadEstoque.dfm=C:\Projetos Delphi\Sig\uCadCliente.dfm</Transaction>
+    <Transaction>2026/12/06 14:46:52.994,=C:\Projetos Delphi\Sig\uCadCliente.pas</Transaction>
+    <Transaction>2026/12/06 17:01:48.630,=C:\Projetos Delphi\Sig\Unit1.pas</Transaction>
+    <Transaction>2026/12/06 17:02:08.149,C:\Projetos Delphi\Sig\uAtualizaBanco.pas=C:\Projetos Delphi\Sig\Unit1.pas</Transaction>
+    <Transaction>2026/12/06 18:12:28.681,=C:\Projetos Delphi\Sig\Unit1.pas</Transaction>
+    <Transaction>2026/12/06 18:16:36.478,C:\Projetos Delphi\Sig\uSimulador.pas=C:\Projetos Delphi\Sig\Unit1.pas</Transaction>
+    <Transaction>2026/12/06 18:16:36.478,C:\Projetos Delphi\Sig\uSimulador.dfm=C:\Projetos Delphi\Sig\Unit1.dfm</Transaction>
+  </Transactions>
+</BorlandProject>
