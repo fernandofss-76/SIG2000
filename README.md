@@ -1,5 +1,7 @@
 Delphi Rio – só componentes nativos
+
 Firebird: Firebird-2.5.9.27139-0_Win32
+
 O arquivo do banco de dados, deve ser “BANCO.FDB” e deve estar no mesmo diretório do Executável “Sig.exe”;
 	Sig.exe
 	BANCO.FDB
