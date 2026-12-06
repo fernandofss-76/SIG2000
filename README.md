@@ -13,6 +13,9 @@ Dentro da pasta Arquivos existem os arquivos utilizados no banco e uma cópia in
 	01_estrutura.sql
 	02_carga_inicial.sql
 	BANCO_inicial.FDB
+	delete pedido 3 produto 157.sql
+	delete pedido 4 cliente 4.sql
+
 
 SALDO
 
@@ -26,4 +29,7 @@ PEDIDOS
 FALHAS E CONCORRÊNCIAS
 1.	Para simular os itens CA08, C09 criei um tela que permite forçar os erros de acesso ao site https://dummyjson.com; 
 Montei para simular os erros 401, 404, 503
-2.	Para simular o CA10 excluí o produto 157 e importei o pedido 3;
+2. Para simular o CA10a excluí o produto portal 157 e importei o pedido 3
+(Arquivos\delete pedido 3 produto 157.sql);
+3. Para simular o CA10c, CA10d, CA10e, CA10f excluí o cliente portal 4 e importei o pedido 4;
+(Arquivos\delete pedido 4 cliente 4.sql);
