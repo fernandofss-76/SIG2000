@@ -504,10 +504,14 @@ begin
     qry.SQL.Add('	    E.QTD_RESERVADA = (E.QTD_RESERVADA + :QTD_RESERVADA)	');
     qry.SQL.Add('	WHERE	');
     qry.SQL.Add('	    PRODUTO_ID = :PRODUTO_ID	');
+    qry.SQL.Add('	    AND (coalesce(E.qtd_fisica,0) - coalesce(E.qtd_reservada,0)) >= :QTD_RESERVADA ');
 
     qry.ParamByName('PRODUTO_ID').AsInteger    := aCodProduto;
     qry.ParamByName('QTD_RESERVADA').AsInteger := aQtdeReservar;
     qry.ExecSQL;
+
+    if qry.RowsAffected = 0 then
+      raise Exception.Create('Não foi possivel atualizar reserva!');
 
   finally
     qry.Close;
